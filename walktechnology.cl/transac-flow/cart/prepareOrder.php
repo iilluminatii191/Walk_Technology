@@ -1,0 +1,1 @@
+<?php header("Location: /transac-flow/checkout/review/?fastCheck"); ?>

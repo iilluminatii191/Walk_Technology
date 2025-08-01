@@ -1,0 +1,9 @@
+                    <!-- ITEM --><div class="large-4 medium-6 small-12 cell card">
+                        <div class="theme-hub hov-theme-hover shadow white-font" style="margin: 0; padding-bottom: 1px; padding-top: 20px;"><center>
+                            <img src="http://www.walktechnology.cl/assets/images/paypal.svg" style="height: 77px;">
+                            <h4><b>PayPal</b></h4>
+                            <p style="line-height: 19px; font-size: 1.1em;">Completarás el pago en dólares.</p>
+                            <p style="line-height: 3px; font-size: 1.45em;"><b>US$<?=clp2usd($basis['amount'], 1)?></b></p>
+                        </center></div>
+                        <a href="pay-punchout.php?payId=<?=$payId?>&medio=2" class="button secondary w-100p" style="font-size: 1.3em; margin: 0; padding: 14px;">PAGAR AHORA</a>
+                    </div>

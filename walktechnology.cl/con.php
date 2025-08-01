@@ -1,0 +1,1 @@
+<?php require dirname($_SERVER['DOCUMENT_ROOT'], 1) . '/core.php'; ?>
